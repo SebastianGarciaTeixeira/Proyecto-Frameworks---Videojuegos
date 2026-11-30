@@ -19,8 +19,6 @@ app.use(
 );
 */
 
-app.use(express.json());
-
 app.get("/", (req, res) => {
   res.json({
     nombre: "API de videojuegos",

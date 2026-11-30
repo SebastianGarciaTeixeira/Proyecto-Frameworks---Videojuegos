@@ -1,9 +1,8 @@
 const API_BASE = import.meta.env.VITE_API_URL ?? "http://localhost:3000";
 const API_URL = `${API_BASE}/api/videojuegos`;
-const API_KEY = "clase-frameworks-2026";
  
 function obtenerApiKey() {
-  return sessionStorage.getItem("apiKey") ?? API_KEY;
+  return sessionStorage.getItem("apiKey") ?? "";
 }
  
 async function peticion(url, opciones, mensajeError) {

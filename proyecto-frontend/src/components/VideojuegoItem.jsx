@@ -8,7 +8,7 @@ function VideojuegoItem ({ videojuego, onCambiarEstado, onEliminar }) {
       <p><strong>Fecha de Publicación:</strong> {videojuego.publicadoEn}</p>
       <p><strong>Estado:</strong> {videojuego.terminado ? 'Terminado' : 'Pendiente'}</p>
       <button onClick={() => onCambiarEstado(videojuego)}>
-        {videojuego.completado ? "Actualizar" : "Completar"}
+        {videojuego.terminado ? "Marcar como pendiente" : "Marcar como terminado"}
       </button>
       <button onClick={() => onEliminar(videojuego.id)}>Eliminar</button>
     </article>

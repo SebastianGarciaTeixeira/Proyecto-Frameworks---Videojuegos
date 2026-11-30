@@ -61,8 +61,8 @@ export async function crearVideojuego(req, res) {
         descripcion: descripcion?.trim() || null,
         desarrolladora: desarrolladora.trim(),
         plataforma: plataforma.trim(),
-        terminado: terminado,
-        publicadoEn: publicadoEn
+        terminado: terminado === true,
+        publicadoEn: publicadoEn ? new Date(publicadoEn) : undefined
       }
     });
 
