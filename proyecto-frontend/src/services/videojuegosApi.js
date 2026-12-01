@@ -10,7 +10,7 @@ async function peticion(url, opciones, mensajeError) {
   try {
     respuesta = await fetch(url, opciones);
   } catch {
-    console.error("Error exacto al crear:", error); // <-- Añade esta línea
+    console.error("URL:", url, "Opciones:", opciones, "Error:", error);
     throw new Error(
       "No se puede conectar con el servidor. ¿Está arrancado el Backend?"
     );
