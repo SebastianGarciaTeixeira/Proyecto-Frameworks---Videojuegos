@@ -9,12 +9,13 @@ async function peticion(url, opciones, mensajeError) {
   let respuesta;
   try {
     respuesta = await fetch(url, opciones);
-  } catch {
+  } catch (error) {
     console.error("URL:", url, "Opciones:", opciones, "Error:", error);
     throw new Error(
       "No se puede conectar con el servidor. ¿Está arrancado el Backend?"
     );
   }
+
   if (!respuesta.ok) {
     const cuerpo = await respuesta.json().catch(() => ({}));
     throw new Error(
