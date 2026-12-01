@@ -76,6 +76,7 @@ function VideojuegoForm({ onCrear }) {
           type="text" 
           value={plataforma} 
           onChange={e => setPlataforma(e.target.value)} 
+          required
         />
       </label>
 
